@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cross-sell — Здравсити, Фрунзе 224</title>
+  <link rel="stylesheet" href="/styles.css?v=20261207-13" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">CS</div>
+        <div>
+          <div class="brand-title">Cross-sell для фармацевта</div>
+          <div class="brand-sub">готовые рекомендации · <span id="pharmacy-label">Здравсити, пр. Фрунзе, 224</span></div>
+        </div>
+      </div>
+      <div class="top-actions">
+        <a class="report-link" href="/report.html" target="_blank" rel="noreferrer">Полный отчёт</a>
+        <span class="snapshot" title="Снимок наличия">снимок 07.12</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Что допродать?</h1>
+        <p class="hero-sub">Введите товар, действующее вещество, болезнь или запрос покупателя — покажем, что предложить из ассортимента этой аптеки.</p>
+
+        <div class="search" id="search">
+          <div class="search-icon">⌕</div>
+          <input
+            id="product-input"
+            type="text"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="Товар, вещество, болезнь или запрос: нафтизин, нафазолин, насморк…"
+            role="combobox"
+            aria-autocomplete="list"
+            aria-expanded="false"
+            aria-controls="suggestions"
+          />
+          <div class="search-spinner" id="search-spinner" hidden></div>
+          <ul class="suggestions" id="suggestions" role="listbox" hidden></ul>
+        </div>
+
+      </section>
+
+      <section class="status" id="status" hidden></section>
+
+      <section class="result" id="result" hidden>
+        <div class="main-card">
+          <div class="main-copy">
+            <div class="main-label">Основной товар</div>
+            <h2 id="main-name"></h2>
+            <div class="main-meta">
+              <span id="main-category"></span>
+              <span class="dot">·</span>
+              <span id="main-price"></span>
+              <span class="dot" id="status-dot" hidden>·</span>
+              <span id="main-status" class="status-badge" hidden></span>
+            </div>
+          </div>
+          <div class="main-side">
+            <div class="scenario" id="main-scenario"></div>
+          </div>
+        </div>
+
+        <div class="main-products" id="main-products" hidden></div>
+
+        <div class="summary">
+          <div class="summary-text" id="summary-text"></div>
+        </div>
+
+        <div class="roles" id="roles"></div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <span>Ассортимент и цены — снимок наличия аптеки «Здравсити», Томск, пр. Фрунзе, 224.</span>
+      <span>Рекомендации носят справочный характер, финальное решение — за фармацевтом.</span>
+    </footer>
+  </div>
+
+  <script src="/app.js?v=20261207-13"></script>
+</body>
+</html>

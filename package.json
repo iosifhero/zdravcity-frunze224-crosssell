@@ -1,0 +1,9 @@
+{
+  "name": "zdravcity-frunze224-crosssell",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cross-sell app for Zdravcity pharmacy, Tomsk, Frunze 224",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
